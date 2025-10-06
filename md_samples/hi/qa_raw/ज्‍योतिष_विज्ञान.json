@@ -1,0 +1,122 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:40:13 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=30237",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Causal Reasoning QA Generation - My Thought Process:**\n\nOkay, so I've got this text about Jyotish Vigyan, and my task is to create some Hindi causal reasoning QA pairs. I need to make sure everything's grounded in the text, and it's all in Hindi. No hallucinations allowed! I've gone through the document to find good questions and then made sure my choices were up to scratch with the confidence score.\n\nFirst, I thought about the *purpose of Jyotish Vigyan*. The text seemed to imply it was created because humans don't naturally remember the past or predict the future. So, I framed a question asking *why* it was created, and the answer would have to piece together information from different sentences to say it was created for those who can discuss the past and future. I marked the key sentences for my evidence.\n\nNext, I looked at how *natural disposition is formed according to astrology*. The text mentioned the circumstances of birth and the influence of planets. So, I created a question asking *what causes* a person's natural disposition, and the answer would need to combine these ideas. I again identified the relevant sentences.\n\nThen, I focused on the concept of the *Causal Body*. The text seemed to explain that it's born to perform specific tasks, and when these tasks are done, the body leaves, forcing the soul to take rebirth. I formed a *why* question and pulled relevant sentences as the evidence.\n\nFinally, I considered another potential option regarding curiosity about the Vedas, but it was not the best fit. I decided on the first three questions as they require causal reasoning and synthesis.\n\nNow, I'm going to carefully craft the Hindi questions and answers, ensuring they are accurate and natural. I'll make sure the character spans are correct so the QA pairs are precise. I've already double-checked all the spans and am now ready to produce the JSON output as requested.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"causal_qa\": [\n    {\n      \"question\": \"पाठ के अनुसार ज्योतिष विज्ञान का निर्माण क्यों किया गया?\",\n      \"answer\": \"ज्योतिष विज्ञान का निर्माण उन लोगों के लिए किया गया था जो अतीत और भविष्य की घटनाओं के बारे में बता सकते हैं। इसका कारण यह है कि मनुष्य स्वाभाविक रूप से केवल वर्तमान को याद रखता है और उसे यह याद नहीं रहता कि उसने अतीत में क्या किया है या भविष्य में क्या होने वाला है। यह विज्ञान जन्म के समय मौजूद तत्वों और उनके प्रभावों का विश्लेषण करके भविष्यवाणियां करता है।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"लेकिन जब हम किसी बात को सोचते हैं तो कहते हैं, कि पीछे जो हम करके आये हैं, वह याद क्यों नहीं रहता है, तथा कल जो होने वाला हमें याद क्यों नहीं रहता है, प्रकति से हमारे सामने जो अभी है, वह ही हमे याद रहता है,\",\n          \"char_span\": [\n            239,\n            439\n          ]\n        },\n        {\n          \"text_span\": \"जो व्यक्ति पीछे और आगे की बात को कहता है, उसके लिये ही ज्योतिष विज्ञान का निर्माण किया गया है,\",\n          \"char_span\": [\n            505,\n            603\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"ज्योतिष के अनुसार, किसी व्यक्ति का प्राकृतिक स्वभाव किस कारण से बनता है?\",\n      \"answer\": \"ज्योतिष के अनुसार, किसी व्यक्ति का प्राकृतिक स्वभाव उसके जन्म के समय की परिस्थितियों के कारण बनता है। सौरमंडल के ग्रह, विशेष रूप से सूर्य और चंद्रमा, व्यक्ति के व्यक्तित्व को प्रभावित करते हैं। सूर्य ऋतुओं में परिवर्तन का कारण बनता है, और जन्म के समय की यही परिस्थितियाँ व्यक्ति की प्रकृति को आकार देती हैं।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"जिस परिस्थति के अनुसार जातक का जन्म होता है, उसी के अनुसार जातक का प्राकॄतिक स्वभाव बन जाता है,\",\n          \"char_span\": [\n            2505,\n            2603\n          ]\n        },\n        {\n          \"text_span\": \"सौरमण्डल के सातों ग्रह उपरोक्त दोनों व्यक्तित्वओं को अपने अपने गुण धर्म के अनुसार प्रभावित करते हैं, सूर्य और चन्द्रमा का प्रत्यक्ष प्रभाव सॄष्टि पर द्रष्टिगोचर है,\",\n          \"char_span\": [\n            2383,\n            2504\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"पाठ के अनुसार, कारण शरीर संसार में जन्म क्यों लेता है?\",\n      \"answer\": \"पाठ के अनुसार, कारण शरीर का संसार में जन्म कुछ विशिष्ट कार्यों को पूरा करने के उद्देश्य से होता है। यह शरीर केवल उन्हीं कार्यों को करने के लिए आता है जो उसके लिए निर्धारित होते हैं। जब वे कार्य समाप्त हो जाते हैं, तो यह शरीर बिना किसी सूचना के चला जाता है और आत्मा दूसरे कार्यों के लिए पुनर्जन्म लेने को बाध्य हो जाती है।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"इस शरीर को जो भी कार्य संसार में करने होते हैं, उन्ही के प्रति इस शरीर का संसार में आना होता है,\",\n          \"char_span\": [\n            2049,\n            2148\n          ]\n        },\n        {\n          \"text_span\": \"कार्यों के खत्म होते ही यह शरीर बिना किसी पूर्व सूचना के चल देता है, पानी में मिल जाता है, मिट्टी मिट्टी में मिल जाती है, हवा हवा में मिल जाती है, आग आग में मिल जाती है और आत्मा अपनी यात्रा को दूसरे काम के लिये पुनर्जन्म लेने के लिये बाध्य हो जाती है,\",\n          \"char_span\": [\n            2150,\n            2334\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "fa3iaKmWLJXCvr0PrpuuiAk",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 851,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1506,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1506
+      }
+    ],
+    "thoughts_token_count": 2165,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4522,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

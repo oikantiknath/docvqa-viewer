@@ -1,0 +1,149 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:42:32 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=33075",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**QA Generation Process Summary**\n\nI've meticulously reviewed the provided text about \"Siya Ke Ram\" and its context to fulfill the task. My process began with a deep dive into the constraints: I ensured adherence to every requirement, from question and answer language to the use of verifiable evidence. Confidence in the correctness of the process is at 5/5.\n\nI began by generating three candidate question-answer pairs: Raavan's decision to abduct Sita, Sita's refusal to return to Ayodhya, and Bharat's decision to place Ram's slippers on the throne.\n\nFor each pair, I considered the underlying conditional reasoning—the \"if/then\" relationships—that motivated each action or decision. I also meticulously identified and extracted relevant \"text\\_span\" and calculated the precise \"char\\_span\" for all evidence items to maintain accuracy. I confirmed the logic of each potential pair and assessed its fit within the constraints.\n\nFinally, I developed three strong, reasoned QA pairs, ensuring each question required thoughtful synthesis, and each answer was supported by multiple pieces of evidence. Each question and answer are in Hindi.\n\nNow, I'm prepared to construct the JSON output.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"conditional_qa\": [\n    {\n      \"question\": \"रावण ने सीता का अपहरण करने का निर्णय क्यों लिया?\",\n      \"answer\": \"रावण ने सीता का अपहरण करने का फैसला मुख्य रूप से अपनी बहन शूर्पणखा के अपमान का बदला लेने के लिए किया, जिसकी नाक लक्ष्मण ने काट दी थी। इसके अतिरिक्त, उसे सीता के स्वयंवर में हुई अपनी हार और राजा जनक द्वारा किए गए अपमान की भी याद आई, जिसका बदला लेने की उसने शपथ ली थी। इन दोनों घटनाओं ने मिलकर उसे सीता का अपहरण करने के लिए प्रेरित किया, क्योंकि उसे पता चला कि सीता राम की कमजोरी है।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"शूर्पणखा ने रावण से राम द्वारा उसके अपमान का बदला लेने के लिए कहा।\",\n          \"char_span\": [\n            4981,\n            5046\n          ]\n        },\n        {\n          \"text_span\": \"रावण को राम के बारे में जानकारी मिलती है और उसे पता चलता है कि सीता राम की कमजोरी है। उन्हें सीता के स्वयंवर और जनक से बदला लेने की शपथ पर हुई घटना भी याद है। रावण सीता का अपहरण करने का फैसला करता है\",\n          \"char_span\": [\n            5320,\n            5500\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"राम के वापस बुलाने पर भी सीता ने अयोध्या लौटने से क्यों मना कर दिया?\",\n      \"answer\": \"सीता ने अयोध्या लौटने से इसलिए इनकार कर दिया क्योंकि अयोध्या के समाज ने उनकी पवित्रता पर संदेह किया था। उनका मानना था कि ऐसी जगह लौटना उनके लिए गलत होगा और यह उन सभी महिलाओं के साथ विश्वासघात होगा जिन्हें समान दुर्दशा का सामना करना पड़ा। अपनी पवित्रता का अंतिम प्रमाण देने के लिए, उन्होंने अयोध्या लौटने के बजाय अपनी माँ, भूमि में समाकर अपने दिव्य निवास पर लौटना चुना।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"सीता ने अयोध्या लौटने से इनकार कर दिया क्योंकि यह वह समाज था जिसने उनके चरित्र पर संदेह किया था, और वह इसे वापस नही हो सकती क्योंकि यह उन्के पक्ष में गलत होगा और उन सभी अन्य महिलाओं के साथ विश्वासघात होगा जिन्होंने उसके समान दुर्दशा का सामना किया है।\",\n          \"char_span\": [\n            9714,\n            9940\n          ]\n        },\n        {\n          \"text_span\": \"अपनी पवित्रता के अंतिम वसीयतनामा के रूप में, सीता राम का सामना करने के बाद, अपनी माँ, भूमि में वापस जाकर अपने आकाशीय निवास पर लौटती हैं।\",\n          \"char_span\": [\n            9942,\n            10070\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"भरत ने स्वयं राजा बनने के बजाय राम की पादुकाओं को सिंहासन पर क्यों रखा?\",\n      \"answer\": \"भरत ने अयोध्या का राजा बनने से इनकार कर दिया क्योंकि वह अपनी माँ कैकेयी के कार्यों से सहमत नहीं थे। जब उन्होंने राम से वनवास से लौटने का अनुरोध किया, तो राम ने अपने पिता को दिए वचन का सम्मान करने के लिए मना कर दिया। चूँकि राम वापस नहीं आ सकते थे, भरत ने उनकी पादुकाओं को सिंहासन पर रखकर उनके प्रतिनिधि के रूप में शासन करने का निर्णय लिया, यह दर्शाते हुए कि राम ही असली राजा हैं।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"भरत ने अयोध्या का राजा बनने से इंकार कर दिया।\",\n          \"char_span\": [\n            3865,\n            3896\n          ]\n        },\n        {\n          \"text_span\": \"भरत ने राम से अयोध्या लौटने का अनुरोध किया, लेकिन उन्होंने मना कर दिया। वह जनक से कहते है कि वह नहीं लौटेगे क्योंकि वह पिता दशरथ से किए गए वचन को पूरा करना चाहता है। भरत ने राम से उनकी चप्पलें मांगी। भरत ने राम की चप्पलों को सिंहासन पर बिठाया।\",\n          \"char_span\": [\n            4084,\n            4310\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": {
+        "citations": [
+          {
+            "end_index": 3864,
+            "license": "",
+            "publication_date": null,
+            "start_index": 3614,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE_%E0%A4%95%E0%A5%87_%E0%A4%B0%E0%A4%BE%E0%A4%AE"
+          },
+          {
+            "end_index": 7649,
+            "license": "",
+            "publication_date": null,
+            "start_index": 7399,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE_%E0%A4%95%E0%A5%87_%E0%A4%B0%E0%A4%BE%E0%A4%AE"
+          },
+          {
+            "end_index": 10948,
+            "license": "",
+            "publication_date": null,
+            "start_index": 10698,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE_%E0%A4%95%E0%A5%87_%E0%A4%B0%E0%A4%BE%E0%A4%AE"
+          }
+        ]
+      },
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "CK7iaL2ZJs2N1e8Pg56BuQo",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 931,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 6172,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 6172
+      }
+    ],
+    "thoughts_token_count": 2573,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 9676,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

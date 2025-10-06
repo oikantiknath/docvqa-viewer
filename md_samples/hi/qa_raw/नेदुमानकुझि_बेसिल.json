@@ -1,0 +1,122 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:40:15 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=20597",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Thought Process: Compressing Information into Hindi QA Pair**\n\nOkay, I've got this. The goal is to create one high-quality, reasoning-based question-and-answer pair in Hindi, focusing on summarizing Nedumankuzhy Basil's career, and keeping it concise. The input is a short biography, so I need to make the most of the limited information.\n\nFirst, I identified the key pieces of information: his name, nickname, birthdate, role (cricketer), team (Kerala), bowling style, and debut matches. I also recognized the \"Compressive Summary\" instruction means the question should solicit a brief overview or main points.\n\nNext, I drafted a question in Hindi, aiming for a general summary of his cricket journey. The Hindi used should be standard, easily understood by an educated user. The initial question was, \"नेदुमानकुझि बेसिल के क्रिकेट करियर का संक्षिप्त विवरण दें।\" (Provide a brief description of Nedumankuzhy Basil's cricket career.)\n\nThe answer had to be equally concise and directly drawn from the text. I combined the facts about his bowling style, team, and debuts into a coherent sentence structure in Hindi, emphasizing the chronological flow of his career milestones.\n\nI then went back and made sure the question and answer accurately reflected the information in the source text. Finally, I meticulously cross-referenced the answer with the spans of text used to create it, making sure they were accurate. I ensured the answer was factual and complete within the context of the input document.\n\nAfter a review, I realized that I could tighten the original answer by adding \"and\" to connect the debut facts. This made the answer more succinct and fluent.\n\nThe final result is a single well-crafted QA pair that succinctly encapsulates the provided information about Nedumankuzhy Basil's professional cricket career.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"summarization_qa\": [\n    {\n      \"question\": \"दस्तावेज़ के आधार पर नेदुमानकुझि बेसिल के क्रिकेट करियर का सारांश प्रस्तुत करें।\",\n      \"answer\": \"नेदुमानकुझि बेसिल, जिन्हें एन पी बेसिल के नाम से भी जाना जाता है, केरल के लिए खेलने वाले एक भारतीय क्रिकेटर हैं। वह दाएं हाथ के मध्यम गति के गेंदबाज हैं, जिन्होंने जनवरी 2020 में रणजी ट्रॉफी में अपना प्रथम श्रेणी पदार्पण किया। इसके बाद, उन्होंने फरवरी 2021 में विजय हजारे ट्रॉफी में अपनी लिस्ट ए की शुरुआत की।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"नेदुमानकुज़ी पॉलोस बेसिल (जन्म 20 अक्टूबर 1996), जिन्हें एन पी बेसिल के नाम से जाना जाता है, एक भारतीय क्रिकेटर हैं, जो केरल के लिए घरेलू क्रिकेट खेलते हैं।\",\n          \"char_span\": [\n            61,\n            202\n          ]\n        },\n        {\n          \"text_span\": \"वह दाएं हाथ के मध्यम गति के गेंदबाज हैं।\",\n          \"char_span\": [\n            204,\n            242\n          ]\n        },\n        {\n          \"text_span\": \"उन्होंने आंध्र प्रदेश के खिलाफ 2019-20 रणजी ट्रॉफी में केरल के लिए 27 जनवरी 2020 को प्रथम श्रेणी में पदार्पण किया।\",\n          \"char_span\": [\n            244,\n            355\n          ]\n        },\n        {\n          \"text_span\": \"उन्होंने २० फरवरी २०२१ को अपनी लिस्ट ए में पदार्पण किया, २०२०-२१ में विजय हजारे ट्रॉफी में केरल के लिए।\",\n          \"char_span\": [\n            357,\n            463\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "f63iaOj2E8OXosUP-KLMoAo",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 432,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 744,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 744
+      }
+    ],
+    "thoughts_token_count": 1903,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3079,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

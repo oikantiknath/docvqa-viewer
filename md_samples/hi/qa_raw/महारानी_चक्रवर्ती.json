@@ -1,0 +1,149 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:40:53 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=34051",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Conditional QA Pair Generation for Maharani Chakravorty**\n\nI've been tasked with generating conditional reasoning QA pairs in Hindi from the provided text about Maharani Chakravorty.  It's a short, primarily biographical text, so I'll need to be creative in crafting these questions.  My goal is to extract questions and answers *only* from the text, expressed in Hindi, demanding conditional reasoning and synthesis. The output must be a JSON object with specific formatting.\n\nFirst, I examined the text carefully.  The key information includes Maharani's background as an Indian molecular biologist, her groundbreaking work in organizing the first lab course on recombinant DNA techniques in Asia, her education, and a list of awards. The provided text, however, contains a clear typo regarding her birth year (1987 instead of 1937), which I must adhere to per the constraints.\n\nI began by trying to identify obvious \"if/then\" scenarios. However, the text is factual, not hypothetical. I considered questions about her interest in science, but framing a good conditional question here seemed difficult, as her interest is attributed to her grandfather's influence. I could ask, *what would have happened if she wasn't influenced by her grandfather*, but the text doesn't provide the answer.\n\nI then shifted my focus to the relationships between her education, research, and awards. I contemplated questions like *what achievements might she have gained post-PhD*, however, the given dates were inconsistent and made this avenue impossible.\n\nNext, I focused on the awards section. I formulated a question: *\"यदि कोई शोधकर्ता चिकित्सा विज्ञान में उत्कृष्ट कार्य करता है, तो बीएचयू उन्हें किस प्रकार सम्मानित कर सकता है, जैसा कि महारानी चक्रवर्ती के मामले में देखा गया?\" (If a researcher does excellent work in medical science, how might BHU honor them, as seen in the case of Maharani Chakravorty?)\"*. The answer is directly derived from the listed awards.\n\nI went on to create a second QA pair around her research interests: *\"यदि कोई महारानी चक्रवर्ती के शोध क्षेत्रों का अनुसरण करना चाहता है, तो उन्हें किन विषयों का अध्ययन करना होगा?\" (If someone wants to follow Maharani Chakravorty's research areas, what subjects would they have to study?)\"*. This requires connecting her PhD work on microbial protein synthesis with her work on recombinant DNA.\n\nMy third question delves into the recognition she received in 1981: *\"१९८१ में महारानी चक्रवर्ती की विशेषज्ञता को किन शर्तों पर कई संस्थानों द्वारा मान्यता दी गई थी?\" (Under what conditions was Maharani Chakravorty's expertise recognized by multiple institutions in 1981?)\"* The answer requires synthesizing information from multiple award listings.\n\nI've carefully formulated the questions to elicit the required synthesis and provide answers that are grounded in the text. I'm now ready to convert this into the required JSON format, including character spans for the evidence.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"conditional_qa\": [\n    {\n      \"question\": \"यदि कोई शोधकर्ता चिकित्सा विज्ञान में उत्कृष्ट कार्य करता है, तो महारानी चक्रवर्ती के उदाहरण के अनुसार बीएचयू उन्हें किस प्रकार सम्मानित कर सकता है?\",\n      \"answer\": \"महारानी चक्रवर्ती को मिले सम्मानों के आधार पर, यदि कोई शोधकर्ता चिकित्सा विज्ञान में उत्कृष्ट प्रदर्शन करता है, तो बनारस हिंदू विश्वविद्यालय (बीएचयू) का चिकित्सा विज्ञान संस्थान उन्हें मान्यता दे सकता है। यह सम्मान मेरिट के प्रमाण पत्र और सर्वश्रेष्ठ शोध पुरस्कार के रूप में हो सकता है।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"चिकित्सा विज्ञान संस्थान, बीएचयू की मेरिट का प्रमाण पत्र (१९७५-७६)\",\n          \"char_span\": [\n            404,\n            465\n          ]\n        },\n        {\n          \"text_span\": \"चिकित्सा विज्ञान संस्थान, बीएचयू का सर्वश्रेष्ठ शोध पुरस्कार (१९७९)\",\n          \"char_span\": [\n            468,\n            532\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"यदि कोई महारानी चक्रवर्ती के शोध क्षेत्रों का अनुसरण करना चाहता है, तो उसे किन विषयों का अध्ययन करना पड़ सकता है?\",\n      \"answer\": \"महारानी चक्रवर्ती के पथ पर चलने के लिए, किसी को आणविक जीव विज्ञान का अध्ययन करना होगा। विशेष रूप से, उन्हें माइक्रोबियल प्रोटीन संश्लेषण जैसे विषयों पर ध्यान केंद्रित करना होगा, जो उनकी पीएचडी का विषय था। इसके अतिरिक्त, पुनः संयोजक डीएनए तकनीक का ज्ञान भी महत्वपूर्ण होगा, क्योंकि उन्होंने इस क्षेत्र में एशिया का पहला प्रयोगशाला पाठ्यक्रम आयोजित किया था।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"महाराणी चक्रवर्ती** एक भारतीय आणविक जीवविज्ञानी है।\",\n          \"char_span\": [\n            61,\n            109\n          ]\n        },\n        {\n          \"text_span\": \"चक्रवर्ती ने माइक्रोबियल प्रोटीन संश्लेषण पर पीएचडी की।\",\n          \"char_span\": [\n            350,\n            400\n          ]\n        },\n        {\n          \"text_span\": \"उन्होंने १९८१ में एशिया और सुदूर पूर्व में पुनः संयोजक डीएनए तकनीक पर पहली प्रयोगशाला पाठ्यक्रम का आयोजन किया।\",\n          \"char_span\": [\n            111,\n            214\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"१९८१ में महारानी चक्रवर्ती की विशेषज्ञता को किन शर्तों पर कई संस्थानों द्वारा मान्यता दी गई थी?\",\n      \"answer\": \"वर्ष १९८१ में महारानी चक्रवर्ती की विशेषज्ञता को कई महत्वपूर्ण उपलब्धियों के आधार पर मान्यता मिली। उन्होंने एशिया और सुदूर पूर्व में पुनः संयोजक डीएनए तकनीक पर पहला प्रयोगशाला पाठ्यक्रम आयोजित किया। इसी वर्ष, उन्हें आईसीएमआर द्वारा वाई. एस. नारायण राव पुरस्कार और मेडिकल काउंसिल ऑफ इंडिया द्वारा हरि ओम आश्रम एलेम्बिक रिसर्च अवार्ड से भी सम्मानित किया गया।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"उन्होंने १९८१ में एशिया और सुदूर पूर्व में पुनः संयोजक डीएनए तकनीक पर पहली प्रयोगशाला पाठ्यक्रम का आयोजन किया।\",\n          \"char_span\": [\n            111,\n            214\n          ]\n        },\n        {\n          \"text_span\": \"आईसीएमआर द्वारा वाई. एस. नारायण राव पुरस्कार (१९८१)\",\n          \"char_span\": [\n            569,\n            616\n          ]\n        },\n        {\n          \"text_span\": \"मेडिकल काउंसिल ऑफ इंडिया द्वारा हरि ओम आश्रम एलेम्बिक रिसर्च अवार्ड (१९८१)\",\n          \"char_span\": [\n            619,\n            691\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": {
+        "citations": [
+          {
+            "end_index": 8168,
+            "license": "",
+            "publication_date": null,
+            "start_index": 7843,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%80_%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80"
+          },
+          {
+            "end_index": 8558,
+            "license": "",
+            "publication_date": null,
+            "start_index": 8209,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%80_%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80"
+          },
+          {
+            "end_index": 9991,
+            "license": "",
+            "publication_date": null,
+            "start_index": 9667,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%80_%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80"
+          }
+        ]
+      },
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "pa3iaNiZMJmgvr0P3c-s6Qo",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 859,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 766,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 766
+      }
+    ],
+    "thoughts_token_count": 2671,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4296,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

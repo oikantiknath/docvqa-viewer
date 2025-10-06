@@ -1,0 +1,37 @@
+{
+  "number_quantity_qa": [
+    {
+      "question": "अंतर्राष्ट्रीय संदर्भ दीर्घवृत्ताभ की विषुवतीय त्रिज्या कितनी है?",
+      "answer": {
+        "verbatim_text": "63,77,388 मीटर",
+        "answer_start": 14891,
+        "answer_end": 14905,
+        "left_context": "* अर्ध दीर्घाक्ष या विषुवतीय त्रिज्या (semi major axis, i.e. equatorial radius) **a** = ",
+        "right_context": ",\n\n* दीर्घवृतता (ellipticity) अर्थात् चपटापन (flattening) **f = 1- b/a** = 1/297\n\n###"
+      },
+      "type": "extractive"
+    },
+    {
+      "question": "अंतर्राष्ट्रीय संदर्भ दीर्घवृत्ताभ का चपटापन कितना है?",
+      "answer": {
+        "verbatim_text": "1/297",
+        "answer_start": 5741,
+        "answer_end": 5746,
+        "left_context": "* दीर्घवृतता (ellipticity) अर्थात् चपटापन (flattening) **f = 1- b/a** = ",
+        "right_context": "\n\n### परिकलित राशियाँ (Calculated Quantities)\n\nअर्धलघुअक्ष या ध्रुवीय त्रिज्या (semi-minor"
+      },
+      "type": "extractive"
+    },
+    {
+      "question": "अंतर्राष्ट्रीय संदर्भ दीर्घवृत्तज का आयतन कितना है?",
+      "answer": {
+        "verbatim_text": "10,83,31,97,80,000 घन किलो मीटर",
+        "answer_start": 15469,
+        "answer_end": 15500,
+        "left_context": "दीर्घवृत्तज का आयतन (volume of the ellipsiod) = ",
+        "right_context": "\n\nदीर्घवृत्तज के बराबर पृष्ट वाले गोले (sphere) की त्रिज्या (radius) = 63,71,227.7 मीटर\n\nदीर्घवृत्तज"
+      },
+      "type": "extractive"
+    }
+  ]
+}

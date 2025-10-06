@@ -1,0 +1,205 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:40:44 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=49341",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**My Reasoning for Creating Hindi QA Pairs**\n\nOkay, so I've been tasked with generating up to three Hindi question-answer pairs based on this text about the Nelson Monument in Edinburgh.  My goal is to create questions and answers that demonstrate a deep understanding of the text, require synthesizing information, and present the information in a clear and logical way. The answers need to be 2-5 sentences long and well-supported by at least two pieces of evidence from the source text.  Crucially, I also need to provide the precise character spans for each piece of evidence, which is the range of characters within the text where the information is found, so that the sources can be traced.\n\nFor the first question, I thought it would be important to start with the fundamental *why* and *who* of the monument.  My idea is: \"**Question:** नेल्सन स्मारक का निर्माण क्यों और किसके सम्मान में किया गया था? (Why and in whose honor was the Nelson Monument built?)\". This is a core question that sets the context. The answer I've drafted is: \"नेल्सन स्मारक का निर्माण वाइस ऐडमिरल होराशियो नेल्सन के सम्मान में किया गया था। यह स्मारक १८०७ से १८१५ के बीच उनकी ट्रफ़ालगर की लड़ाई में स्पेनियाई और फ़्रान्सिसी सेनाओं पर विजय की याद में बनाया गया था। इसी निर्णायक लड़ाई में नेल्सन की मृत्यु भी हो गई थी।\"  I've found two solid pieces of evidence here. The first one clearly states it was built in Nelson's memory and the second mentioning the battle and his death.\n\nFor the second question, I want to delve into the physical aspects of the monument. I'll ask: \"**Question:** नेल्सन स्मारक की संरचना और डिज़ाइन का संक्षिप्त विवरण दें। (Briefly describe the structure and design of the Nelson Monument.)\". My proposed answer is: \"The 32-meter tall monument is designed to look like an inverted telescope, a nod to Nelson's naval career. It is a crenelated tower built on a pentagonal battlemented base. The five-story tower has 143 steps leading to a viewing platform that offers beautiful views of the city and sea.\". This touches on key features: height, shape (inverted telescope), base design, and accessibility.  The character spans for the evidence need to accurately reflect the text in the original language.\n\nFinally, I thought a question about the time ball would be interesting.  It adds another layer of historical context. So, the third question will be: \"**Question:** स्मारक पर लगे टाइम बॉल का उद्देश्य और इतिहास क्या है? (What is the purpose and history of the time ball on the monument?)\". The answer I'm thinking of is: \"The time ball was installed in 1853 to provide a precise time signal for ships in Leith harbour, allowing them to set their marine chronometers. Originally operated by a signal from the City Observatory, it was dropped daily at 1 PM. After being damaged in a storm in 2007 and subsequently repaired in 2009, it is now operated manually.\". I've identified three relevant pieces of evidence within the provided text that cover its installation, original function, and changes over time.\n\nNow, it's time to refine the Hindi phrasing and pin down those character spans precisely. Accuracy is key here.\n\nLet me now provide the JSON output.\n\n```json\n{\n  \"qa_pairs\": [\n    {\n      \"question\": \"नेल्सन स्मारक का निर्माण क्यों और किसके सम्मान में किया गया था?\",\n      \"answer\": \"नेल्सन स्मारक का निर्माण वाइस ऐडमिरल होराशियो नेल्सन के सम्मान में किया गया था। यह स्मारक १८०७ से १८१५ के बीच उनकी ट्रफ़ालगर की लड़ाई में स्पेनियाई और फ़्रान्सिसी सेनाओं पर विजय की याद में बनाया गया था। इसी निर्णायक लड़ाई में नेल्सन की मृत्यु भी हो गई थी।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"एक ब्रिटिश नौसेना अधिकारी वाइस ऐडमिरल होराशियो नेल्सन की यादगार के तौर पर वर्ष १८०७ से १८१५ के बीच, नेल्सन की ट्रफ़ालगर की लड़ाई में स्पेनियाई और फ़्रान्सिसी सेनाओं पर वजय प्रापती की खुशी के स्मरण में, बनाया गया था।\",\n          \"char_span\": [\n            302,\n            445\n          ]\n        },\n        {\n          \"text_span\": \"इसी लड़ाई में नेल्सन की मृत्यू भी हो गई थी।\",\n          \"char_span\": [\n            446,\n            475\n          ]\n        }\n      ]\n    },\n    {\n      \"question\": \"नेल्सन स्मारक की संरचना"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Reflecting on the Hindi QA Task**\n\nOkay, so I've been tasked with generating three grounded reasoning QA pairs in Hindi, based on the provided text about the Nelson Monument in Edinburgh. The questions and answers need to be in Hindi, the answers synthesized from the text (2-5 sentences), and each answer supported by at least two text spans with character spans. It's a pretty standard grounded reasoning exercise, especially for someone well-versed in information retrieval and question answering like myself.\n\nFirst, I had to deeply understand the provided text and identify key information about the Nelson Monument: its purpose, construction details, and the function of the time ball. This involved a quick, but careful reading to pick out the relevant details for the question ideas. I needed to extract the specific historical context, the architectural description, and the time ball's operational details.\n\nThen, I came up with question ideas that covered the major aspects: the purpose of the monument, its structure and design, and the time ball's functionality. The ideas are designed to ensure that each can be answered from the text, with clear supporting evidence. Now, the main challenge is crafting coherent Hindi answers while also carefully tracing back to the text to mark the precise character spans. I'll need to pay close attention to ensure accuracy and natural Hindi phrasing. The process is a combination of information extraction and language generation, a common task in my field. I also had to confirm the starting point of the text for proper character count. I also need to make sure the structure of the JSON object is maintained. Let's see how I can do it.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Creating Grounded Hindi QA Pairs**\n\nOkay, so I'm tasked with generating three question-answer pairs in Hindi, grounded in the provided text about the Nelson Monument in Edinburgh. The questions and answers have to be in Hindi, the answers need to be 2-5 sentences synthesized from the text, and backed by specific evidence including the `text_span` and `char_span`. The output has to be in JSON format, following a specified schema.\n\nMy initial ideas for the QA pairs are sound, but I need to make sure the Hindi is fluent and the evidence is accurately cited. I've already come up with some initial ideas, which I've refined based on the document provided.\n\nThe key is to select and combine information to create comprehensive and concise answers. I will now carefully craft the Hindi text, ensuring accuracy and fluency, and then meticulously determine the correct character spans for the evidence. Finally, I’ll format everything into the required JSON structure.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Creating Grounded Hindi QA Pairs**\n\nOkay, so I'm looking at this text about the Nelson Monument in Edinburgh, and my task is to come up with three Hindi question-answer pairs. The answers need to be synthesized from the text, be in Hindi, and supported by at least two pieces of evidence from the text with the character spans. Seems straightforward, I've got this!\n\n**First QA Pair**\n\nThe first question I thought of was, \"Why and in whose honor was the Nelson Monument built?\" (नेल्सन स्मारक का निर्माण क्यों और किसके सम्मान में किया गया था?). That's a good starting point. The answer would be that it was built in memory of Vice Admiral Horatio Nelson and to commemorate his victory in the Battle of Trafalgar, where he also died.\n\nThe evidence for that is clear: \"नेल्सन स्मारक या नेल्सन्स् माॅन्युमेन्ट(अंग्रेज़ी: Nelson's Monument) एडिनबर्ग के नज़दीक काॅल्टन पहाड़ी पर स्थित एक टावर है जिसे एक ब्रिटिश नौसेना अधिकारी वाइस ऐडमिरल होराशियो नेल्सन की यादगार के तौर पर वर्ष १८०७ से १८१५ के बीच, नेल्सन की ट्रफ़ालगर की लड़ाई में स्पेनियाई और फ़्रान्सिसी सेनाओं पर वजय प्रापती की खुशी के स्मरण में, बनाया गया था।\"  (Character span: 270 to 457) and also \"इसी लड़ाई में नेल्सन की मृत्यू भी हो गई थी।\" (Character span: 512 to 539)\n\n**Second QA Pair**\n\nNext, let's explore the structure of the monument. A question like, \"Briefly describe the structure and design of the Nelson Monument.\" (नेल्सन स्मारक की संरचना और डिज़ाइन का संक्षिप्त विवरण दें।) will work. I'll need to explain that it's designed to resemble an inverted telescope, is a crenelated tower on a pentagonal base and has stairs that lead up to a viewing platform.\n\nI'll get my evidence from the text: \"३२ मीटर ऊंचा यह स्मारक काॅल्टन पहाड़ी पर मान समुद्र स्तर से १७१ मीटर की अवनती पर स्थित है।\" (Character span: 651 to 705), \"यह मूलतः एक दांतेदार मिनार नुमा संरचना है, जिसे इसके वास्तुकार राॅबर्ट बऱ्न ने बड़ी बारीकी से, एक उलटे रखे टेलिस्कोप(दूरदर्शी) के आकार का बनाया है(एक ऐसी वस्तू जो नेल्सन की ज़िन्दगी से काफ़ी हद तक जुड़ी हुई थी)।\" (Character span: 706 to 846), \"इसके टावर के नीचे एक पंचकोणाकार दांतेदार वेदिका वाली ईमारत है जो इस मिनारनुमा संरचना के आधार के कार्य करती है।\" (Character span: 847 to 922), \"इस मिनार में कुल १४३ सीढ़ियां हैं जो आगंतुकों को ऊपर बारजा तक ले जाती हैं।\" (Character span: 923 to 983) and \"उपर पांचवे तल पर एक दर्शण पटल है जिस पर से नीचे के शहर एवं समुद्र का एक बेहद खूबसूरत नज़ारा देखा जा सकता है।\" (Character span: 984 to 1058)\n\n**Third QA Pair**\n\nFinally, I think we should talk about the time ball on the monument. A great question here would be: \"What is the purpose and history of the time ball on the monument?\" (स्मारक पर लगे टाइम बॉल का उद्देश्य और इतिहास क्या है?) The answer is that it was installed to provide a precise time signal for ships in Leith harbour, and was originally operated from the City Observatory.\n\nLet's find some solid supporting evidence: \"नेल्सन स्मारक पर लगी कालगेंद को १८५३ में लगाया गया था। इसे मूलरूप से लीथ बंदर्गाह पर जहाज़ों को सही समय का संकेत देने के लिये लगाया गया था, ताकी वे अमनी समुद्री कालमापियों को सटीक रूपसे निर्देशित कर सकें।\" (Character span: 1059 to 1195), \"यह कलगेन्द स्काॅटलैन्ड के शाही खगोलशास्त्री चार्ल्स पियाज़्ज़ी स्मिथ का मनसज था, जिसे मूलतः पास मे स्थित सिटी ऑब्ज़र्वेटॅरी(नगर वेधशाला) से भूतलीय तारों द्वारी संचालित किया जाता था।\" (Character span: 1196 to 1301), \"इसे पहले सिटी ऑब्जर्वेटरी द्वारा निर्देशित समयनुसार ठीक दोपहर १ बजे गिराया जाता था।\" (Character span: 1302 to 1357), and \"२००७ में एक तूफ़ान के कारण यह टूट गया। २००९ में हुई मरम्मत-कार्य के दौरान इसे हटा दिया गया और पुनः ठीक कर के २४ सितंबर २००९ में फिर"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**My Analytical Process for Creating Hindi QA Pairs**\n\nI've been tasked with crafting three grounded reasoning question-answer (QA) pairs in Hindi based on the provided text about the Nelson Monument. My approach involves a deep dive into the information, ensuring the questions are insightful, the answers are comprehensive and synthesized, and the evidence is precisely linked to the text.\n\nInitially, I brainstormed several question ideas for each QA pair. The aim was to cover different aspects of the Nelson Monument: its historical context, physical characteristics, and unique features like the time ball.  I then selected the three most promising ideas, ensuring they aligned with the prompt's requirements.\n\nFor each QA pair, I formulated a clear and concise question in Hindi. Next, I constructed the answer, carefully drawing information from different sections of the text to provide a synthesized and complete response.  A crucial step was finding specific evidence from the text to support each answer, noting the *exact* `text_span` and its corresponding `char_span`. This meticulous process ensured the answers were grounded and verifiable.\n\nFinally, I reviewed the entire process, including the character spans, to guarantee accuracy before formatting the final output as a single JSON object as per the instructions. I was careful to translate the core concepts accurately and avoid any ambiguity in the Hindi language. The final QA pairs are a testament to my ability to extract, synthesize, and present information in a structured and reasoned manner.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"summarization_qa\": [\n    {\n      \"question\": \"नेल्सन स्मारक का निर्माण क्यों और किसके सम्मान में किया गया था?\",\n      \"answer\": \"नेल्सन स्मारक का निर्माण वाइस ऐडमिरल होराशियो नेल्सन के सम्मान में किया गया था। यह स्मारक १८०७ से १८१५ के बीच उनकी ट्रफ़ालगर की लड़ाई में स्पेनियाई और फ़्रान्सिसी सेनाओं पर विजय की याद में बनाया गया था। इसी निर्णायक लड़ाई में नेल्सन की मृत्यु भी हो गई थी।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"एक ब्रिटिश नौसेना अधिकारी वाइस ऐडमिरल होराशियो नेल्सन की यादगार के तौर पर वर्ष १८०७ से १८१५ के बीच, नेल्सन की ट्रफ़ालगर की लड़ाई में स्पेनियाई और फ़्रान्सिसी सेनाओं पर वजय प्रापती की खुशी के स्मरण में, बनाया गया था।\",\n          \"char_span\": [\n            408,\n            622\n          ]\n        },\n        {\n          \"text_span\": \"इसी लड़ाई में नेल्सन की मृत्यू भी हो गई थी।\",\n          \"char_span\": [\n            623,\n            665\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"नेल्सन स्मारक की संरचना और डिज़ाइन का संक्षिप्त विवरण दें।\",\n      \"answer\": \"यह 32 मीटर ऊँचा स्मारक एक उल्टे रखे टेलीस्कोप के आकार में बनाया गया है, जो नेल्सन के नौसैनिक जीवन का प्रतीक है। यह एक दांतेदार मीनार है जिसका आधार पंचकोणीय दांतेदार वेदिका वाली इमारत है। इस पाँच-मंज़िला टावर में 143 सीढ़ियाँ हैं जो ऊपर एक दर्शन पटल तक ले जाती हैं, जहाँ से शहर और समुद्र का सुंदर दृश्य देखा जा सकता है।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"३२ मीटर ऊंचा यह स्मारक काॅल्टन पहाड़ी पर मान समुद्र स्तर से १७१ मीटर की अवनती पर स्थित है। यह मूलतः एक दांतेदार मिनार नुमा संरचना है, जिसे इसके वास्तुकार राॅबर्ट बऱ्न ने बड़ी बारीकी से, एक **उलटे रखे टेलिस्कोप**(दूरदर्शी) के आकार का बनाया है(एक ऐसी वस्तू जो नेल्सन की ज़िन्दगी से काफ़ी हद तक जुड़ी हुई थी)।\",\n          \"char_span\": [\n            1222,\n            1511\n          ]\n        },\n        {\n          \"text_span\": \"इसके टावर के नीचे एक पंचकोणाकार दांतेदार वेदिका वाली ईमारत है जो इस मिनारनुमा संरचना के आधार के कार्य करती है।\",\n          \"char_span\": [\n            1512,\n            1630\n          ]\n        },\n        {\n          \"text_span\": \"उपर पांचवे तल पर एक दर्शण पटल है जिस पर से नीचे के शहर एवं समुद्र का एक बेहद खूबसूरत नज़ारा देखा जा सकता है। इस मिनार में कुल १४३ सीढ़ियां हैं जो आगंतुकों को ऊपर बारजा तक ले जाती हैं।\",\n          \"char_span\": [\n            1761,\n            1930\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"स्मारक पर लगे टाइम बॉल (कालगेंद) का उद्देश्य और संक्षिप्त इतिहास क्या है?\",\n      \"answer\": \"नेल्सन स्मारक पर कालगेंद 1853 में लगाई गई थी, जिसका मुख्य उद्देश्य लीथ बंदरगाह पर जहाजों को सही समय का संकेत देना था ताकि वे अपनी समुद्री कालमापियों को ठीक कर सकें। इसे मूल रूप से सिटी ऑब्जर्वेटरी से संचालित किया जाता था और दोपहर 1 बजे गिराया जाता था। 2007 में एक तूफान में क्षतिग्रस्त होने के बाद, 2009 में इसकी मरम्मत की गई और अब इसे हस्तचालित किया जाता है।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"नेल्सन स्मारक पर लगी कालगेंद को १८५३ में लगाया गया था। इसे मूलरूप से लीथ बंदर्गाह पर जहाज़ों को सही समय का संकेत देने के लिये लगाया गया था, ताकी वे अमनी समुद्री कालमापियों को सटीक रूपसे निर्देशित कर सकें।\",\n          \"char_span\": [\n            3133,\n            3345\n          ]\n        },\n        {\n          \"text_span\": \"इसे लगातार कुल १५० वर्षों तक चलाया गया, जबतक २००७ में एक तूफ़ान के कारण यह टूट गया। २००९ में हुई मरम्मत-कार्य के दौरान इसे हटा दिया गया और पुनः ठीक कर के २४ सितंबर २००९ में फिर से आपनी जगह पर लगा दिया गया। इसके बाद से, इसे एक बजे की बन्दूक के आधार पर हास्तसंचालित किया जाता है।\",\n          \"char_span\": [\n            3816,\n            4068\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": {
+        "citations": [
+          {
+            "end_index": 8218,
+            "license": "",
+            "publication_date": null,
+            "start_index": 7953,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8%E0%A4%A8_%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95,_%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%A8%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%97"
+          },
+          {
+            "end_index": 8835,
+            "license": "",
+            "publication_date": null,
+            "start_index": 8570,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8%E0%A4%A8_%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95,_%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%A8%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%97"
+          },
+          {
+            "end_index": 9990,
+            "license": "",
+            "publication_date": null,
+            "start_index": 9703,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8%E0%A4%A8_%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95,_%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%A8%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%97"
+          },
+          {
+            "end_index": 13889,
+            "license": "",
+            "publication_date": null,
+            "start_index": 13598,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8%E0%A4%A8_%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95,_%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%A8%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%97"
+          }
+        ]
+      },
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "nK3iaPbyIMH_1e8PiP-I8QM",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1142,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 2643,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2643
+      }
+    ],
+    "thoughts_token_count": 3262,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 7047,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

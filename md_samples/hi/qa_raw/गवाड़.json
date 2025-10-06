@@ -1,0 +1,122 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:39:45 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=22143",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Generating Extractive QA Pairs from Markdown**\n\nOkay, so I've been tasked with crafting three extractive QA pairs from this Markdown text, focusing on dates and times. The questions and answers have to be in Hindi, with the answers directly extracted from the original text. My approach is to first identify the relevant dates and times within the provided text. I spotted \"सन् 2015,\" \"15 सितंबर 2016,\" and \"11 सितंबर 2016.\"\n\nNext, I'm formulating questions around these dates. For \"सन् 2015,\" I've framed the question: \"मधु आचार्य 'आशावादी' को किस वर्ष साहित्य अकादमी पुरस्कार से सम्मानित किया गया?\" The answer is \"2015\", which I've confirmed by checking the context, which says \"...उन्हें सन् 2015 में...\". \n\nFor the date \"15 सितंबर 2016,\" the question becomes: \"साहित्य अकादमी का अकादमी पुरस्कार पृष्ठ मूल रूप से किस तारीख को संग्रहीत किया गया था?\"  The answer is \"15 सितंबर 2016.\" The context confirms this, stating \"...मूल से 15 सितंबर 2016 को पुरालेखित.\"\n\nLastly, for \"11 सितंबर 2016,\" my question is: \"अकादमी पुरस्कार पृष्ठ पर किस तिथि को पहुँचा गया था?\" The answer is \"11 सितंबर 2016.\" Contextually, this is correct, as the text indicates \"...अभिगमन तिथि 11 सितंबर 2016.\"\n\nNow, I'm constructing the final JSON output. This involves creating a `question` field (in Hindi), an `answer` object (containing the `verbatim_text`, `answer_start`, `answer_end`, `left_context`, and `right_context`), and a `type` field set to \"extractive\" for each QA pair.  I've carefully calculated the character indices for each answer and extracted the surrounding context (up to 80 characters before and after). I've ensured that all the information is accurate and correctly formatted according to the specifications.  I'm about to output the JSON, confident that the QA pairs are well-formed and accurate.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"date_time_qa\": [\n    {\n      \"question\": \"मधु आचार्य 'आशावादी' को किस वर्ष साहित्य अकादमी पुरस्कार से सम्मानित किया गया?\",\n      \"answer\": {\n        \"verbatim_text\": \"2015\",\n        \"answer_start\": 140,\n        \"answer_end\": 144,\n        \"left_context\": \"साहित्यकार मधु आचार्य 'आशावादी' द्वारा रचित एक उपन्‍यास है जिसके लिये उन्हें सन् \",\n        \"right_context\": \" में राजस्थानी भाषा के लिए साहित्य अकादमी पुरस्कार से सम्मानित किया गया।[1]\\n\\nसन्दर्भ\\n\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"साहित्य अकादमी का अकादमी पुरस्कार पृष्ठ मूल रूप से किस तारीख को संग्रहीत किया गया था?\",\n      \"answer\": {\n        \"verbatim_text\": \"15 सितंबर 2016\",\n        \"answer_start\": 220,\n        \"answer_end\": 234,\n        \"left_context\": \"↑  \\\"अकादमी पुरस्कार\\\". साहित्य अकादमी. मूल से \",\n        \"right_context\": \" को पुरालेखित. अभिगमन तिथि 11 सितंबर 2016.\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"अकादमी पुरस्कार पृष्ठ पर किस तिथि को पहुँचा गया था?\",\n      \"answer\": {\n        \"verbatim_text\": \"11 सितंबर 2016\",\n        \"answer_start\": 255,\n        \"answer_end\": 269,\n        \"left_context\": \"पुरस्कार\\\". साहित्य अकादमी. मूल से 15 सितंबर 2016 को पुरालेखित. अभिगमन तिथि \",\n        \"right_context\": \".\\n\\n\\n\\n|  |  |\\n| --- | --- |\\n| Stub icon | *यह लेख एक आधार है। जानकारी जोड़कर इसे\"\n      },\n      \"type\": \"extractive\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "Ya3iaMn_Hoa81e8PurCRiAo",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 461,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 566,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 566
+      }
+    ],
+    "thoughts_token_count": 1757,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2784,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

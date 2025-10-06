@@ -1,0 +1,26 @@
+{
+  "key_value_qa": [
+    {
+      "question": "भागीपुर उमराव गाँव का निर्देशांक क्या है?",
+      "answer": {
+        "verbatim_text": "27°30′N 79°24′E﻿ / ﻿27.5°N 79.4°E﻿ / 27.5; 79.4",
+        "answer_start": 362,
+        "answer_end": 409,
+        "left_context": "निर्देशांक: ",
+        "right_context": "\n\n**भागीपुर उमराव** कायमगंज, फर्रुखाबाद, उत्तर प्रदेश स्थित एक गाँव है।"
+      },
+      "type": "extractive"
+    },
+    {
+      "question": "भागीपुर उमराव गाँव भारत के किस राज्य में स्थित है?",
+      "answer": {
+        "verbatim_text": "उत्तर प्रदेश",
+        "answer_start": 450,
+        "answer_end": 462,
+        "left_context": "**भागीपुर उमराव** कायमगंज, फर्रुखाबाद, ",
+        "right_context": " स्थित एक गाँव है।"
+      },
+      "type": "extractive"
+    }
+  ]
+}

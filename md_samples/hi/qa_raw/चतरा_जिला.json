@@ -1,0 +1,122 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:39:43 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=20108",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**My Thought Process for Generating the JSON Object**\n\nOkay, so I need to create a JSON object containing up to three extractive question-answer pairs in Hindi, all about numbers and quantities from this Markdown text about the Chatra district.  The process breaks down into a few clear steps:\n\nFirst, I need to *thoroughly scan* the text and identify all the numerical values and quantities mentioned.  I'm looking for things like area, population, population density, and counts of subdivisions. I need to be *precise* here, noting down each number with its associated unit or context.  This initial analysis is crucial; the entire output relies on accurate identification of these key facts.\n\nNext, I'll formulate *three* meaningful questions in Hindi, each targeting one of the identified numbers. The questions should be clear, concise, and directly ask about a specific quantity. I will then extract the corresponding answer from the text. For each answer, I'll need to capture the exact string (\"verbatim_text\"), and then painstakingly calculate the *exact starting and ending indices* within the source text. These indices are *critical* for the extraction to work correctly. I'll also grab some context around each answer by looking at the *left and right strings* to help give context to the answer.\n\nNow comes the JSON object *construction*. I'll create the main structure, the `number_quantity_qa` array, and populate it with objects for each question-answer pair. Each object will have `question`, `answer` (containing the indices and the verbatim text), and a `type` field.  I need to be *meticulous* about the JSON format, ensuring that it's perfectly valid.\n\nTo pinpoint the index values, I need to get the full source text and perform string searches. I will use the string matches for the answers to locate the position of those values in the text. I need to be *very careful* with these index calculations; even a small error will invalidate the whole thing.\n\nFinally, a crucial *validation* step. I'll mentally verify the JSON's correctness. Does it follow the specified schema? Are all the questions and answers in Hindi? Are the answers verbatim, and are the start and end indices correct? Is the context included? Have I kept within the three pairs limit? Is there any extraneous text outside the JSON? This validation is *essential* to ensuring that the generated JSON is correct and useful. After all this I'm confident that the output will be correct and useful.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"number_quantity_qa\": [\n    {\n      \"question\": \"चतरा जिले का क्षेत्रफल कितना है?\",\n      \"answer\": {\n        \"verbatim_text\": \"3,706 किमी²\",\n        \"answer_start\": 211,\n        \"answer_end\": 222,\n        \"left_context\": \"| **क्षेत्रफल** : | \",\n        \"right_context\": \" |\\n| **जनसंख्या**(2011):  • घनत्व : | 10,42,304  280/किमी² |\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"2011 में चतरा जिले की जनसंख्या कितनी थी?\",\n      \"answer\": {\n        \"verbatim_text\": \"10,42,304\",\n        \"answer_start\": 261,\n        \"answer_end\": 270,\n        \"left_context\": \"| **जनसंख्या**(2011):  • घनत्व : | \",\n        \"right_context\": \"  280/किमी² |\\n| **उपविभागों के नाम:** | मण्डल |\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"चतरा जिले में उपविभागों की संख्या कितनी है?\",\n      \"answer\": {\n        \"verbatim_text\": \"12\",\n        \"answer_start\": 341,\n        \"answer_end\": 343,\n        \"left_context\": \"| **उपविभागों की संख्या:** | \",\n        \"right_context\": \" |\\n| **मुख्य भाषा(एँ):** | हिन्दी |\"\n      },\n      \"type\": \"extractive\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "X63iaPbhHKaM1e8P4arFyQg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 435,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 684,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 684
+      }
+    ],
+    "thoughts_token_count": 1474,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2593,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

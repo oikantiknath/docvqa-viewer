@@ -1,0 +1,146 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:42:13 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=33909",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Summarizing the QA Extraction Process**\n\nOkay, so I need to create three Hindi question-answer pairs from the provided text, focusing on extracting key-value information. The answers have to be verbatim substrings, and I'll need to generate questions in Hindi. I'm aiming for an extractive QA approach, meaning the answer will be directly pulled from the text.  I've reviewed the markdown text about \"Rango\" and identified several potential key-value pairs like director, main actor, characters, and release year.\n\nI initially identified 17 potential pairs, but the ones with \"????\" are useless. So, I filtered those out. The character list isn't the best for these pairs, so I focused on the information given about the film itself.\n\nI've decided on these three pairs for the Hindi Q&A: \"Director,\" \"Dub version release year,\" and \"Media.\" I've created the questions in Hindi, ensuring they are natural and relevant. I've also identified the answer, which is a contiguous substring in Hindi. Then, I needed to locate the indexes within the text and ensure the context length is okay. Finally, I'll package it all into the expected JSON format.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Generating Hindi QA Pairs for the 'Rango' Movie**\n\nOkay, so I've been given some Markdown text about the movie \"Rango,\" and my task is to extract three key-value question-answer pairs in Hindi. The answers have to be directly from the text, no paraphrasing, and, of course, the questions and answers need to be in Hindi. The output needs to be in a specified JSON format.\n\nFirst, I need to identify the key-value pairs. Scanning the text, I'm looking for clear relationships – who directed it, what year the dub version was released, that kind of thing. After going through the text, I see some good possibilities.  \"निर्देशक (Director): गोर वरबन्स्की\" jumps out, as does \"डब संस्करण जारी करने का वर्ष (Dub version release year): २०१२\" and \"मीडिया (Media): टेलीविज़न (एचबीओ डिफ़ाइंड)\".\n\nNow, I'm translating these key-value pairs into relevant Hindi questions.  For \"गोर वरबन्स्की,\" I'll frame a question like, \"फिल्म का निर्देशन किसने किया?\" (Who directed the film?).  For \"२०१२,\" the question will be \"डब संस्करण किस वर्ष जारी किया गया था?\" (In which year was the dub version released?). And for \"टेलीविज़न (एचबीओ डिफ़ाइंड),\" it'll be \"डब संस्करण का मीडिया क्या था?\" (What was the media for the dub version?).\n\nI need to make sure the answers are verbatim. So, for the first pair, the answer is \"गोर वरबन्स्की.\" For the second, it's \"२०१२.\" And for the third, it is \"टेलीविज़न (एचबीओ डिफ़ाइंड)\". It's crucial that these are taken *exactly* as they appear in the original text.\n\nNext, I need to check the criteria. Extractive QA? Yes. Hindi? Yes. Contiguous Substring? Yes. 3 pairs? Yup. Key-value info? Absolutely. Now, I should make sure the contexts that I provide along with the answers are within the character limit of 80. I'll need to check the JSON format output.\n\nThe indices are also required to be accurate, so I'll generate the start and end character positions in the text for each of the answers. I will need to provide them as well.\n\nThe generated data will then be provided in a JSON format. I am confident that these three question-answer pairs fully satisfy all the requirements.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Final QA Pair Generation Process**\n\nOkay, here's what I've decided to do. I need to create three Hindi question-answer pairs from this \"Rango\" text. The answers *must* be extracted directly from the text and be contiguous. I'm focusing on finding key-value relationships. After carefully examining the text, I identified several potential candidates, but many were missing values or weren't clear key-value pairs.\n\nUltimately, I chose these three:\n\n1.  **Who directed the film? (फिल्म का निर्देशन किसने किया?)** The answer is \"गोर वरबन्स्की\". This aligns perfectly with a key-value structure, and the answer is right there in the text. I've also identified the start and end positions within the document.\n\n2.  **In which year was the dub version released? (डब संस्करण किस वर्ष जारी किया गया था?)** The answer is \"२०१२\". Again, a straightforward key-value pair, directly extracted from the \"Dubbing Details\" section. The indices are clear, and the context is suitable.\n\n3.  **What was the media for the dub version? (डब संस्करण का मीडिया क्या था?)** The answer is \"टेलीविज़न (एचबीओ डिफ़ाइंड)\". This is another direct key-value pair, with a clear question and a verbatim answer. Indexing is straightforward, and context is within the desired length.\n\nI re-read the relevant text snippets and double-checked that these are the optimal choices based on the criteria. The questions are in Hindi, and the answers are extracts from the original text in Hindi. The values are the correct, succinct answers. The contexts around the answers are also short. I've double-checked everything to make sure this is accurate. I'm satisfied with this selection and ready to create the final JSON output.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"key_value_qa\": [\n    {\n      \"question\": \"फिल्म का निर्देशन किसने किया?\",\n      \"answer\": {\n        \"verbatim_text\": \"गोर वरबन्स्की\",\n        \"answer_start\": 269,\n        \"answer_end\": 282,\n        \"left_context\": \"***रैंगो*** (अंग्रेज़ी: Rango) २०११ में बनी अमरीकी कंप्यूटर एनिमेटेड पारिवारिक फ़िल्म है जिसका निर्देशन \",\n        \"right_context\": \" द्वारा किया गया है व जॉनी डेप मुख्य भूमिका में है।\\n\\nपात्र\\n-----\\n\\n* जॉनी डेप - रैंगो, एक गिर्गिट\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"डब संस्करण किस वर्ष जारी किया गया था?\",\n      \"answer\": {\n        \"verbatim_text\": \"२०१२\",\n        \"answer_start\": 626,\n        \"answer_end\": 630,\n        \"left_context\": \"### हिन्दी डबिंग कलाकार\\n\\n* डब संस्करण जारी करने का वर्ष: \",\n        \"right_context\": \"\\n* मीडिया: टेलीविज़न (एचबीओ डिफ़ाइंड)\\n* निर्देशक: ????\\n* अनुवाद: ????\\n* समायोजन: ????\\n* उत्पादन: ????\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"डब संस्करण के लिए मीडिया क्या था?\",\n      \"answer\": {\n        \"verbatim_text\": \"टेलीविज़न (एचबीओ डिफ़ाइंड)\",\n        \"answer_start\": 641,\n        \"answer_end\": 667,\n        \"left_context\": \"* डब संस्करण जारी करने का वर्ष: २०१२\\n* मीडिया: \",\n        \"right_context\": \"\\n* निर्देशक: ????\\n* अनुवाद: ????\\n* समायोजन: ????\\n* उत्पादन: ????\\n\\nसन्दर्भ\\n-------\\n\\n1. ↑  Kaufman, Amy (March\"\n      },\n      \"type\": \"extractive\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "9a3iaM6-DPmF1e8P5qCf4A8",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 514,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1176,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1176
+      }
+    ],
+    "thoughts_token_count": 2396,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4086,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

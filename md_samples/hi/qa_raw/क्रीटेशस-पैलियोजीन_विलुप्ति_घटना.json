@@ -1,0 +1,122 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:39:55 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=31836",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Finalized Thought Process for Generating Conditional Reasoning QA Pairs**\n\nI've carefully reviewed the text and meticulously followed my self-imposed constraints. I'm confident I can create two robust conditional reasoning question-answer pairs in Hindi. My primary focus is to ensure the questions require logical thinking and synthesis, while the answers are grounded in the text.\n\nI began by establishing a checklist to guarantee that the questions and answers adhere to specific parameters, such as being in Hindi, using only the provided text, requiring evidence, and avoiding external facts. I've set my confidence level at 5/5, indicating my belief in the adherence to all the rules.\n\nI then entered a \"mental sandbox\" phase where I brainstormed several QA pair ideas. I wanted to craft questions that would challenge the user's understanding of the Cretaceous-Paleogene extinction event. After careful consideration, I've discarded the third QA pair idea as it's not quite as strong as the first two.\n\nThe first QA pair explores a counterfactual scenario: \"What if the asteroid hadn't thrown so much dust into the air?\" The answer synthesizes multiple pieces of evidence: the blocking of sunlight by the dust, the subsequent extreme cold, the resulting death of vegetation, and the eventual mass extinction. This shows a deep understanding of the causal chain. I meticulously checked that the evidence items directly supported each part of the answer.\n\nThe second QA pair delves into the significance of the Chicxulub crater's discovery. The question asks, \"What if the crater had not been found?\" The answer connects the crater's discovery to the asteroid impact theory's acceptance. It correctly outlines the initial ridicule the theory faced and how the crater provided crucial evidence.\n\nI've performed a final check of each QA pair, ensuring that each element aligns with the criteria. The evidence is directly relevant and quoted accurately. The Hindi is natural and grammatically correct.\n\nI believe these two QA pairs successfully test conditional reasoning, require synthesis of information, are grounded in the text, and follow all the rules. I'm ready to produce the JSON output.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"conditional_qa\": [\n    {\n      \"question\": \"यदि क्षुद्रग्रह के प्रहार से वायु में धूल और मलबा न उछला होता तो विलुप्ति की घटना पर क्या प्रभाव पड़ता?\",\n      \"answer\": \"यदि क्षुद्रग्रह के प्रहार के बाद वायु में धूल और मलबा न उछलता, तो संभवतः विलुप्ति की घटना इतनी विनाशकारी नहीं होती। धूल और मलबे ने वर्षों तक सूरज की किरणों को पृथ्वी तक पहुँचने से रोक दिया, जिससे ग्रह पर अत्यधिक ठंड हो गई। प्रकाश की इस कमी के कारण पहले वनस्पतियाँ और फिर उन पर निर्भर जीव मरने लगे, जिससे पृथ्वी की तीन-चौथाई प्रजातियाँ विलुप्त हो गईं।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"उनकी सोच थी कि इस वस्तु के पृथ्वी पर प्रहार के असर तो बुरे थे ही लेकिन उसके तुरंत उपरांत वायु में इतनी धूल व मलबा उछल गया जो वर्षों तक सूरज की किरणों को ज़मीन तक पहुँचने से रोकता रहा।\",\n          \"char_span\": [\n            1153,\n            1301\n          ]\n        },\n        {\n          \"text_span\": \"पूरे ग्रह पर अत्यधिक ठंड हो गई और प्रकाश के आभाव से पहले वनस्पति और फिर उन पर निर्भर प्राणी मरने लगे।\",\n          \"char_span\": [\n            1302,\n            1401\n          ]\n        },\n        {\n          \"text_span\": \"जिसमें बहुत तेज़ी से पृथ्वी की तीन-चौथाई वनस्पति व जानवर जातियाँ हमेशा के लिये विलुप्त हो गई।\",\n          \"char_span\": [\n            489,\n            589\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    },\n    {\n      \"question\": \"यदि चिकशुलूब क्रेटर की खोज न हुई होती, तो क्षुद्रग्रह प्रहार के सिद्धांत को लेकर वैज्ञानिक समुदाय की क्या राय होती?\",\n      \"answer\": \"यदि १९९० के दशक में चिकशुलूब क्रेटर की खोज नहीं हुई होती, तो क्षुद्रग्रह प्रहार के सिद्धांत को शायद व्यापक स्वीकृति नहीं मिलती। जब यह प्रस्ताव पहली बार रखा गया था, तो इसका मज़ाक उड़ाया गया था। १८० किमी चौड़े और लगभग ६.६ करोड़ वर्ष पुराने इस क्रेटर की खोज ने इस सिद्धांत को पुख्ता सबूत प्रदान किए, जिससे यह आम वैज्ञानिक-मत बन गया।\",\n      \"evidence\": [\n        {\n          \"text_span\": \"जब यह प्रहार प्रस्ताव सबसे पहले रखा गया तो इसकी खिल्ली उड़ाई गई लेकिन धीरे-धीरे इसको बल देने वाले सबूत मिलने लगे।\",\n          \"char_span\": [\n            1403,\n            1511\n          ]\n        },\n        {\n          \"text_span\": \"१९९० के दशक में मेक्सिको की खाड़ी में चिकशुलूब क्रेटर मिला, जो लगभग १८० किमी चौड़ा था और स्थानीय राख-पत्थर की जाँच से जिसकी आयु भी लगभग ६.६ करोड़ वर्ष पाई गई।\",\n          \"char_span\": [\n            1513,\n            1660\n          ]\n        },\n        {\n          \"text_span\": \"वर्तमान काल में आम वैज्ञानिक-मत यही है कि क्रीटेशस-पैलियोजीन विलुप्ति का कारण एक क्षुद्रग्रह प्रहार ही था\",\n          \"char_span\": [\n            1663,\n            1768\n          ]\n        }\n      ],\n      \"type\": \"reasoning\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "a63iaKzcC5_a1e8P-dCe8Qg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 783,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1871,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1871
+      }
+    ],
+    "thoughts_token_count": 2685,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 5339,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

@@ -1,0 +1,37 @@
+{
+  "specific_text_qa": [
+    {
+      "question": "चूल्हावली भारत के किस राज्य में स्थित है?",
+      "answer": {
+        "verbatim_text": "उत्तर प्रदेश",
+        "answer_start": 258,
+        "answer_end": 270,
+        "left_context": "**चूल्हावली** (Chulhawali) भारत के ",
+        "right_context": " राज्य के फ़िरोज़ाबाद ज़िले में स्थित एक गाँव है।[1][2]"
+      },
+      "type": "extractive"
+    },
+    {
+      "question": "चूल्हावली गाँव किस ज़िले में स्थित है?",
+      "answer": {
+        "verbatim_text": "फ़िरोज़ाबाद ज़िले",
+        "answer_start": 280,
+        "answer_end": 297,
+        "left_context": "भारत के उत्तर प्रदेश राज्य के ",
+        "right_context": " में स्थित एक गाँव है।[1][2]"
+      },
+      "type": "extractive"
+    },
+    {
+      "question": "चूल्हावली क्या है?",
+      "answer": {
+        "verbatim_text": "एक गाँव",
+        "answer_start": 308,
+        "answer_end": 315,
+        "left_context": "उत्तर प्रदेश राज्य के फ़िरोज़ाबाद ज़िले में स्थित ",
+        "right_context": " है।[1][2]"
+      },
+      "type": "extractive"
+    }
+  ]
+}

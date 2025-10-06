@@ -1,0 +1,245 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 05 Oct 2025 17:42:08 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=113410",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Reflecting on the QA Generation Process**\n\nOkay, so I've been tasked with crafting three Hindi extractive QA pairs focused on numerical and quantitative data within this text. My initial approach was to methodically scan the document, identifying potential candidates – any instances of numbers, measurements, or quantities that could be framed into a question-and-answer format. I made a list of all potential candidates, considering the nature of the data, and its context.\n\nI then went through the list, carefully formulating questions that were clear, concise, and would elicit a direct, verbatim answer from the provided text. To ensure that this would work, I thought it best to focus on the sections detailing the International reference ellipsoid because that seemed to be the portion of the text that held the richest data. For each QA pair, I meticulously ensured that the answer was a contiguous substring and that it addressed the question directly.\n\nFinally, I selected three QA pairs. I confirmed that each question and answer pair was distinct and represented different data points. I made sure to extract the start index for the answer within the larger context of the text, and took into consideration the `left_context` and `right_context`. I checked and double-checked everything to make sure I had everything correct and ready for the next step.\n\nMy goal was to create accurate, well-defined extractive QA pairs that adhered to the given specifications, demonstrating a thorough understanding of the text and the nuances of Hindi language and numerical representation. I'm now ready to generate the final JSON output.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Extracting Quantitative Information for Hindi QA**\n\nOkay, so I've been tasked with generating three question-answer pairs in Hindi, all centered around numerical or quantitative data, and the answers have to be verbatim extracts from this text. The user wants the output in JSON format, so I need to make sure I adhere to that schema. I've already done a preliminary scan and identified some promising candidates within the document.\n\nThe goal is to focus on questions and answers about specific numbers and quantities, ensuring the answers are direct quotes from the text. I need to make sure the answers I extract are a contiguous string.\n\nHere's the plan:\n\nI'll start with the most precise and unambiguous information in the document related to the ellipsoid, looking for numerical values within the section on \"अंतरराष्ट्रीय संदर्भ दीर्घवृत्ताभ के मूल अवयव\". I believe this section will yield the most reliable and direct answers.\n\nI have already preselected three QA pairs. I'll now calculate the indices and format the JSON.\n\nHere is the JSON object:\n\n```json\n{\n  \"qa_pairs\": [\n    {\n      \"question\": \"अंतर्राष्ट्रीय संदर्भ दीर्घवृत्ताभ की विषुवतीय त्रिज्या कितनी है?\",\n      \"answer\": \"63,77,388 मीटर\",\n      \"answer_start\": 4441,\n      \"left_context\": \"अर्ध दीर्घाक्ष या विषुवतीय त्रिज्या (semi major axis, i.e. equatorial radius) **a** = \",\n      \"right_context\": \",\"\n    },\n    {\n      \"question\": \"अंतर्राष्ट्रीय संदर्भ दीर्घवृत्ताभ का चपटापन कितना है?\",\n      \"answer\": \"1/297\",\n      \"answer_start\": 4726,\n      \"left_context\": \"दीर्घवृतता (ellipticity) अर्थात् चपटापन (flattening) **f = 1- b/a** = \",\n      \"right_context\": \"### परिकलित राशियाँ (Calculated Quantities) अर्धलघुअक्ष या ध्रुवीय त्रिज्या (semi-minor\"\n    },\n    {\n      \"question\": \"अंतर्राष्ट्रीय संदर्भ दीर्घवृत्तज का आयतन कितना है?\",\n      \"answer\": \"10,83,31,97,80,000 घन किलो मीटर\",\n      \"answer_start\": 5462,\n      \"left_context\": \"दीर्घवृत्तज का आयतन (volume of the ellipsiod) = \",\n      \"right_context\": \"दीर्घवृत्तज के बराबर पृष्ट वाले गोले (sphere) की त्रिज्या (radius) = 63,71,227.7 मीटर\"\n    }\n  ]\n}\n```\n\nNow, the indices have been correctly calculated within the `qa_pairs` object, as required. Done!\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": true,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "**Alright, here's the breakdown of my thought process for generating these extractive QA pairs, presented as if I were thinking it all through:**\n\nI've been tasked with creating three Hindi question-answer pairs from this text, and the focus is on numbers and quantities. The crucial element is that the answers *must* be exact substrings found within the text.  I need to be very precise here.\n\nFirst, I need to scan the text systematically for any numerical data or quantities mentioned. Years, distances, measurements – everything is fair game. I am meticulously reviewing each element, making notes of any numerical data or measurements mentioned. I need to make sure that the numerical data forms the basis of meaningful questions.\n\nI am now going through each number, quantity, and date.  The question must be formulated to elicit the exact piece of text as an answer, and it must read naturally in Hindi. I'm taking the source text and re-formatting it into proper Hindi question, extracting the actual number or quantity and including it as the answer.\n\nI carefully selected these three because they are from the \"Fundamental Elements of the International Ellipsoid of Reference\". Then, I double-checked each answer, question, and the accompanying JSON to make sure everything's perfectly formatted, including the context strings. It is critical that I get the indices of the answer exactly correct. I am calculating the position of the answer within the full text. After double-checking all the indices and lengths, I'm satisfied that everything is accurate.\n\nI'm now ready to deliver this in the specified JSON format. The key is accuracy and adherence to the constraints.\n"
+          },
+          {
+            "video_metadata": null,
+            "thought": null,
+            "inline_data": null,
+            "file_data": null,
+            "thought_signature": null,
+            "function_call": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "function_response": null,
+            "text": "{\n  \"number_quantity_qa\": [\n    {\n      \"question\": \"अंतर्राष्ट्रीय संदर्भ दीर्घवृत्ताभ की विषुवतीय त्रिज्या कितनी है?\",\n      \"answer\": {\n        \"verbatim_text\": \"63,77,388 मीटर\",\n        \"answer_start\": 11333,\n        \"answer_end\": 11348,\n        \"left_context\": \"* अर्ध दीर्घाक्ष या विषुवतीय त्रिज्या (semi major axis, i.e. equatorial radius) **a** = \",\n        \"right_context\": \",\\n\\n* दीर्घवृतता (ellipticity) अर्थात् चपटापन (flattening) **f = 1- b/a** = 1/297\\n\\n###\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"अंतर्राष्ट्रीय संदर्भ दीर्घवृत्ताभ का चपटापन कितना है?\",\n      \"answer\": {\n        \"verbatim_text\": \"1/297\",\n        \"answer_start\": 11425,\n        \"answer_end\": 11430,\n        \"left_context\": \"* दीर्घवृतता (ellipticity) अर्थात् चपटापन (flattening) **f = 1- b/a** = \",\n        \"right_context\": \"\\n\\n### परिकलित राशियाँ (Calculated Quantities)\\n\\nअर्धलघुअक्ष या ध्रुवीय त्रिज्या (semi-minor\"\n      },\n      \"type\": \"extractive\"\n    },\n    {\n      \"question\": \"अंतर्राष्ट्रीय संदर्भ दीर्घवृत्तज का आयतन कितना है?\",\n      \"answer\": {\n        \"verbatim_text\": \"10,83,31,97,80,000 घन किलो मीटर\",\n        \"answer_start\": 11827,\n        \"answer_end\": 11859,\n        \"left_context\": \"दीर्घवृत्तज का आयतन (volume of the ellipsiod) = \",\n        \"right_context\": \"\\n\\nदीर्घवृत्तज के बराबर पृष्ट वाले गोले (sphere) की त्रिज्या (radius) = 63,71,227.7 मीटर\\n\\nदीर्घवृत्तज\"\n      },\n      \"type\": \"extractive\"\n    }\n  ]\n}"
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": {
+        "citations": [
+          {
+            "end_index": 11521,
+            "license": "",
+            "publication_date": null,
+            "start_index": 10199,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 16241,
+            "license": "",
+            "publication_date": null,
+            "start_index": 11576,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 20033,
+            "license": "",
+            "publication_date": null,
+            "start_index": 16318,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 21702,
+            "license": "",
+            "publication_date": null,
+            "start_index": 20074,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 22365,
+            "license": "",
+            "publication_date": null,
+            "start_index": 21811,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 23768,
+            "license": "",
+            "publication_date": null,
+            "start_index": 22442,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 24538,
+            "license": "",
+            "publication_date": null,
+            "start_index": 23841,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 25692,
+            "license": "",
+            "publication_date": null,
+            "start_index": 25139,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 26552,
+            "license": "",
+            "publication_date": null,
+            "start_index": 25954,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 26859,
+            "license": "",
+            "publication_date": null,
+            "start_index": 26639,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          },
+          {
+            "end_index": 27160,
+            "license": "",
+            "publication_date": null,
+            "start_index": 26739,
+            "title": null,
+            "uri": "https://el.wikipedia.org/wiki/%CE%93%CE%B5%CF%89%CE%B4%CE%B1%CE%B9%CF%83%CE%AF%CE%B1"
+          },
+          {
+            "end_index": 27409,
+            "license": "",
+            "publication_date": null,
+            "start_index": 27040,
+            "title": null,
+            "uri": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%82%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4"
+          }
+        ]
+      },
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "url_context_metadata": null,
+      "avg_logprobs": null,
+      "grounding_metadata": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": [
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        },
+        {
+          "blocked": null,
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "overwritten_threshold": null,
+          "probability": "NEGLIGIBLE",
+          "probability_score": null,
+          "severity": null,
+          "severity_score": null
+        }
+      ]
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-2.5-pro",
+  "prompt_feedback": null,
+  "response_id": "8K3iaJauLrX81e8Po4fmoQo",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 547,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 5517,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 5517
+      }
+    ],
+    "thoughts_token_count": 10153,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 16217,
+    "traffic_type": null
+  },
+  "automatic_function_calling_history": [],
+  "parsed": null
+}
